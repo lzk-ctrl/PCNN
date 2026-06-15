@@ -2,6 +2,7 @@ envs/
 wheels/
 conda_pkgs/
 .cache/
+nsys/
 
 __pycache__/
 *.pyc
