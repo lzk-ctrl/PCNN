@@ -1,0 +1,11 @@
+envs/
+wheels/
+conda_pkgs/
+.cache/
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+.DS_Store
